@@ -1,0 +1,73 @@
+# =============================================================================
+# eval_pairs.csv
+# -----------------------------------------------------------------------------
+# Each row has:
+#   - raw_prompt: what a typical Tamil user types WITHOUT the framework
+#   - structured_prompt: the same request WITH your 6-tag framework
+#   - domain: category (education, health, agriculture, etc.)
+#   - raw_response: Gemma's answer to raw prompt (fill after running)
+#   - structured_response: Gemma's answer to structured prompt (fill after running)
+#   - raw_score: human rating 1-5 for raw response (fill after evaluation)
+#   - structured_score: human rating 1-5 for structured response (fill after evaluation)
+# =============================================================================
+id,domain,raw_prompt,structured_prompt,raw_response,structured_response,raw_score,structured_score
+1,education,Pythagoras theorem சொல்லு,"பாத்திரம்: நீ ஒரு ஆசிரியர்
+சூழல்: நான் 10th class Tamil medium student
+பணி: Pythagoras theorem எளிமையாக விளக்கி 2 examples கொடு
+வடிவம்: முதல்ல விளக்கம் அப்புறம் examples
+தொனி: பேச்சு தமிழ் easy words
+வரம்பு: 150 words மட்டும்",,,,
+2,health,நீரிழிவு நோய் என்ன,"பாத்திரம்: நீ ஒரு மருத்துவர்
+சூழல்: என் அப்பாவுக்கு நீரிழிவு நோய் வந்துருக்கு, வீட்டினர் கேக்குறோம்
+பணி: நீரிழிவு நோய் என்ன, எப்படி control பண்றதுன்னு சொல்லு
+வடிவம்: எளிய points-ல
+தொனி: எளிய பேச்சு தமிழ்
+வரம்பு: medical jargon வேண்டாம்",,,,
+3,agriculture,tomato எப்படி பயிரிடுவது,"பாத்திரம்: நீ ஒரு வேளாண்மை நிபுணர்
+சூழல்: நான் Coimbatore-ல 1 acre நிலம் வச்சிருக்கேன், முதல்முறை tomato பயிரிடுகிறேன்
+பணி: tomato பயிரிட step-by-step guide கொடு
+வடிவம்: numbered steps-ல, month-wise
+தொனி: எளிய தமிழ்
+வரம்பு: organic farming மட்டும், chemicals வேண்டாம்",,,,
+4,jobs,resume எழுத help பண்ணு,"பாத்திரம்: நீ ஒரு HR expert
+சூழல்: நான் 2024 CS graduate, fresher, Chennai IT job தேடுகிறேன்
+பணி: என் resume-க்கு ஒரு professional summary எழுது
+வடிவம்: 3-4 sentences மட்டும்
+தொனி: Formal English
+வரம்பு: salary mention பண்ணாத, fresher-friendly ஆ இரு",,,,
+5,government,PM Kisan scheme பத்தி சொல்லு,"பாத்திரம்: நீ ஒரு government scheme expert
+சூழல்: நான் ஒரு சிறு விவசாயி, government schemes பத்தி தெரியல
+பணி: PM Kisan scheme என்ன, யாருக்கு கிடைக்கும், எப்படி apply பண்றதுன்னு சொல்லு
+வடிவம்: 3 sections-ல: என்ன, யாருக்கு, எப்படி
+தொனி: எளிய தமிழ், கிராமத்து மனுஷன் புரியும்படி
+வரம்பு: official website link கொடு",,,,
+6,education,Python programming என்ன,"பாத்திரம்: நீ ஒரு coding teacher
+சூழல்: நான் engineering 1st year student, programming எதுவும் தெரியல
+பணி: Python என்ன, ஏன் கத்துக்கணும்னு சொல்லு
+வடிவம்: simple explanation அப்புறம் 3 real-world uses
+தொனி: தமிழ்-English mix, friendly
+வரம்பு: technical terms avoid பண்ணு",,,,
+7,health,தலைவலி வருது என்ன பண்றது,"பாத்திரம்: நீ ஒரு மருத்துவர்
+சூழல்: என்னோட தலைவலி அடிக்கடி வருது, office-ல screen-முன்னால நிறைய நேரம் இருக்கேன்
+பணி: தலைவலி குறைக்க என்ன பண்ணலாம்னு சொல்லு
+வடிவம்: home remedies முதல்ல, அப்புறம் lifestyle changes
+தொனி: easy பேச்சு தமிழ்
+வரம்பு: doctor-கிட்ட போங்கன்னு மட்டும் சொல்லாத, practical tips கொடு",,,,
+8,finance,savings எப்படி பண்றது,"பாத்திரம்: நீ ஒரு personal finance advisor
+சூழல்: நான் 25 வயசு, ஒரு மாசம் 20000 rupees சம்பளம் வாங்குறேன், savings இல்ல
+பணி: ஒரு simple monthly savings plan கொடு
+வடிவம்: table format-ல: category, amount, percentage
+தொனி: simple தமிழ், practical
+வரம்பு: investments பத்தி சொல்லாத, basic savings மட்டும்",,,,
+9,education,NEET exam prepare பண்றது எப்படி,"பாத்திரம்: நீ ஒரு NEET coach
+சூழல்: நான் 12th Biology student, 6 months-ல NEET exam இருக்கு, Biology strong but Physics weak
+பணி: 6 month study plan கொடு
+வடிவம்: month-by-month breakdown
+தொனி: motivating, Tamil-English mix
+வரம்பு: realistic plan, 8 hours study per day max",,,,
+10,agriculture,மண் பரிசோதனை எப்படி பண்றது,"பாத்திரம்: நீ ஒரு வேளாண்மை scientist
+சூழல்: நான் விவசாயி, என் நிலத்தில் பயிர் சரியா வரல, மண் பரிசோதனை பண்ணணும்னு நினைக்குறேன்
+பணி: மண் பரிசோதனை எப்படி பண்றதுன்னு, எங்க போகணும்னு சொல்லு
+வடிவம்: step-by-step process
+தொனி: எளிய கிராமத்து தமிழ்
+வரம்பு: TN government labs மட்டும் mention பண்ணு",,,,

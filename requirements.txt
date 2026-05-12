@@ -1,0 +1,9 @@
+# =============================================================================
+# requirements.txt
+# Install: pip install -r requirements.txt
+# =============================================================================
+
+streamlit>=1.32.0      # web UI
+requests>=2.31.0       # Ollama HTTP calls
+pandas>=2.0.0          # benchmark CSV read/write
+matplotlib>=3.8.0      # benchmark charts
